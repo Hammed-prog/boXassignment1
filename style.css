@@ -1,0 +1,123 @@
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ; 
+    gap: 10px;
+    
+}
+
+.box1{
+    background-color: aqua;
+    width: 100px;
+    height: 100px;
+    
+}
+
+.box2{
+    background-color: red;
+    width: 100px;
+    height: 100px;
+
+}
+
+
+.box3{ 
+    background-color: gold;
+    width: 100px;
+    height: 100px;
+}
+
+.box1{
+    background-color: aqua;
+    width: 100px;
+    height: 100px;
+}
+
+.box4{
+    background-color: yellowgreen;
+    width: 100px;
+    height: 100px;
+}
+
+.box5{
+    background-color: paleturquoise;
+    width: 100px;
+    height: 100px;
+}
+
+
+.box6{
+    background-color: indianred;
+    width: 100px;
+    height: 100px;
+}
+
+.box7{
+    background-color: rebeccapurple;
+    width: 100px;
+    height: 100px;
+}
+
+.box8{
+    background-color: firebrick;
+    width: 100px;
+    height: 100px;
+}
+
+.box9{
+    background-color: goldenrod;
+    width: 100px;
+    height: 100px;
+}
+
+.box10{
+    background-color: hotpink;
+    width: 100px;
+    height: 100px;
+}
+
+.box11{
+    background-color: magenta;
+    width: 100px;
+    height: 100px;
+}
+
+.box12{
+    background-color: khaki;
+    width: 100px;
+    height: 100px;
+}
+
+
+
+@media (max-width:768px) {
+    .container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    }
+    
+}
+
+
+@media (min-width:768px) and (max-width:1024px) {
+
+     .container{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+    
+}
+
+
+
+
+
+
+
